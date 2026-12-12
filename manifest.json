@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "AmiAmi Price Sort",
+  "version": "1.0",
+  "description": "adds a button which sorts amiami search results by price",
+  "content_scripts": [
+    {
+      "matches": ["https://www.amiami.com/*", "https://slist.amiami.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
