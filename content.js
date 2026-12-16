@@ -1,3 +1,15 @@
+// ==UserScript==
+// @name AmiAmi Price Sort
+// @namespace https://github.com/kayocchiii
+// @version 1.1
+// @description Adds button to sort search results by price on AmiAmi
+// @author kayocchiii
+// @license MIT
+// @match https://www.amiami.com/*
+// @grant none
+// @run-at document-idle
+// ==/UserScript==
+
 /**
  * price sorting functionality for amiami
  *
@@ -12,7 +24,7 @@
  *
  * @author kayocchiii
  * @license MIT
- * @version 1.0
+ * @version 1.1
  */
 
 //setup
